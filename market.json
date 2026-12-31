@@ -5,7 +5,7 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/mir-forge/mir-market",
-  "updatedAt": "2026-12-20T08:30:00.000Z",
+  "updatedAt": "2026-12-31T02:56:36.000Z",
   "plugins": [
     {
       "id": "mir-mail",
@@ -516,6 +516,28 @@
       ],
       "engines": {
         "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-adblock",
+      "name": "Adblock",
+      "version": "0.1.0",
+      "description": "广告与追踪拦截插件：通过 MIR 浏览器的会话请求过滤钩子 + @ghostery/adblocker 引擎拦截广告/追踪请求，支持规则源勾选（EasyList / EasyPrivacy 等）、按站点白名单、今日/累计拦截计数、规则缓存与轻量侧栏面板。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/mir-forge/mir-adblock",
+      "gitUrl": "https://github.com/mir-forge/mir-adblock.git",
+      "tags": [
+        "adblock",
+        "privacy",
+        "browser"
+      ],
+      "capabilities": [
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.177"
       },
       "license": "MIT"
     }
