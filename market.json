@@ -5,7 +5,7 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/mir-forge/mir-market",
-  "updatedAt": "2026-12-31T02:56:36.000Z",
+  "updatedAt": "2026-12-31T09:15:00.000Z",
   "plugins": [
     {
       "id": "mir-mail",
@@ -522,15 +522,16 @@
     {
       "id": "mir-adblock",
       "name": "Adblock",
-      "version": "0.1.0",
-      "description": "广告与追踪拦截插件：通过 MIR 浏览器的会话请求过滤钩子 + @ghostery/adblocker 引擎拦截广告/追踪请求，支持规则源勾选（EasyList / EasyPrivacy 等）、按站点白名单、今日/累计拦截计数、规则缓存与轻量侧栏面板。",
+      "version": "0.2.0",
+      "description": "广告与追踪拦截：EasyList/EasyPrivacy 等公开规则源 + 可添加自有规则列表 URL + 自定义 ABP 规则（支持 `*` 通配 / `||域名^` / `@@` 例外 / `$third-party` 等），侧栏面板可管理规则源与白名单。",
       "author": "MIR Community",
       "homepage": "https://github.com/mir-forge/mir-adblock",
       "gitUrl": "https://github.com/mir-forge/mir-adblock.git",
       "tags": [
         "adblock",
         "privacy",
-        "browser"
+        "browser",
+        "security"
       ],
       "capabilities": [
         "globalPanel",
